@@ -116,11 +116,14 @@ header {
     font-size: 1.5rem;
     font-weight: 700;
     letter-spacing: -0.5px;
+    color: #f8fafc; /* Main white text */
 }
 
 .logo span {
-    color: var(--primary-color);
+    color: var(--primary-color); /* This lights up your symbol in blue/cyan */
+    margin-left: 2px; /* Gives it just a tiny bit of breathing room */
 }
+
 
 nav ul {
     display: flex;
